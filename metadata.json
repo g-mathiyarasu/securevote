@@ -1,0 +1,5 @@
+{
+  "name": "SecureVote",
+  "description": "A secure, real-time online voting system with OTP authentication and admin controls.",
+  "requestFramePermissions": []
+}
